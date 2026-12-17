@@ -1,2 +1,6 @@
 # Keep every file byte for byte. The template seal and the exe use the exact bytes.
 * -text
+
+# Language statistics on GitHub: the screens record and three.js are not the program's own code.
+agenticfolder/screens/** linguist-documentation
+agenticfolder/ui/vendor/** linguist-vendored
