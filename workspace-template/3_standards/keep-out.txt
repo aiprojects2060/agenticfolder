@@ -1,0 +1,1 @@
+# One word, name or phrase per line. No result in 4_work/ may contain it.

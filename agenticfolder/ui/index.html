@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>agenticfolder</title>
+<link rel="stylesheet" href="window.css">
+</head>
+<body>
+<main class="win" id="win">
+  <canvas id="view" aria-hidden="true"></canvas>
+  <div class="bar" data-tauri-drag-region><span data-tauri-drag-region>agenticfolder</span><button id="small" aria-label="Minimize">&#xE921;</button><button id="close" aria-label="Close">&#xE8BB;</button></div>
+  <section class="glass">
+    <form id="form" autocomplete="off" novalidate>
+      <label for="name">Name</label>
+      <input id="name" placeholder="Name of your subject" spellcheck="false" aria-describedby="stop">
+      <label for="place">Put it in</label>
+      <div class="pick"><input id="place" spellcheck="false" aria-describedby="stop"><button type="button" id="choose">Choose</button></div>
+      <div class="under"><p class="stop" id="stop" role="alert"></p><div id="result" hidden><span class="label">Your new folder</span><p class="full" id="path"></p></div></div>
+      <button class="main" id="create" disabled>Create folder</button>
+    </form>
+    <div class="ready" id="ready" hidden>
+      <h1 tabindex="-1" id="title">Your folder is ready</h1>
+      <p class="full" id="made"></p>
+      <div class="next"><span class="label">Open it with your AI and say</span><p>Read AGENTS.md and start.</p><button id="copy">Copy</button></div>
+      <div class="two"><button class="main" id="open">Open folder</button><button id="again">Make another</button></div>
+    </div>
+  </section>
+</main>
+<script src="vendor/three.js"></script>
+<script src="agent3d.js"></script>
+<script src="window.js"></script>
+</body>
+</html>

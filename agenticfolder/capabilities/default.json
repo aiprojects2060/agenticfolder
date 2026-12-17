@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "The title bar: move, minimize and close the window",
+  "windows": ["main"],
+  "permissions": ["core:window:allow-start-dragging", "core:window:allow-minimize", "core:window:allow-close"]
+}

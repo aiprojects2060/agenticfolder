@@ -1,0 +1,2 @@
+# The fingerprint of each file in 1_sources/, taken when the file was first recorded.
+# Written by: python _system/check.py --fix. Do not edit by hand.

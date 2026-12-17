@@ -1,0 +1,9 @@
+# Build output. build.ps1 makes these again.
+/agenticfolder/target/
+/agenticfolder/gen/
+/agenticfolder/agenticfolder.exe
+
+# Settings for one computer only
+/agenticfolder/build.local.ps1
+
+__pycache__/
